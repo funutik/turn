@@ -166,7 +166,7 @@ function art(k,a){const id='p'+(uid++),e=(EM[k]?EM[k][1](a):'').replace(/#fffaf0
 const NEW=n=>({kind:'star',title:'Новая карта '+n,text:'Напиши здесь то, что хочешь показать.',fields:'',links:'',ac:'#15151c'});
 const DEF=()=>clean({name:'fxn',sub:'allofme',layout:'fan',cards:[
  {kind:'heart',title:'personal',text:'howdy',fields:'зовут: игорек\nживу: где-то рядом\n sex: регулярный',links:'',ac:'#15151c'},
- {kind:'music',title:'music',text:'чет слушаю и делаю сам.',fields:'daw: fl\n,links:'',ac:'#26304f'},
+ {kind:'music',title:'music',text:'чет слушаю и делаю сам.',fields:'daw: fl',links:'',ac:'#26304f'},
  {kind:'photo',title:'съемки',text:'пока ничего нет.',fields:'shooting: по людям\n снимаю: домашнее\n в целом: тасую карты',links:'',ac:'#3a2a33'},
  {kind:'link',title:'links',text:'alllinks here.',fields:'',links:'Telegram | https://t.me/funwhitee',ac:'#2f3238'}]});
 const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
