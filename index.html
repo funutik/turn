@@ -164,11 +164,11 @@ function art(k,a){const id='p'+(uid++),e=(EM[k]?EM[k][1](a):'').replace(/#fffaf0
  +(k?'<g transform="scale(.66)">'+e+'</g>':'<circle r="9" fill="url(#'+id+'g)" stroke="#0b0b10"/>')+'</g>'
  +(k?pip:'')+'</svg>'}
 const NEW=n=>({kind:'star',title:'Новая карта '+n,text:'Напиши здесь то, что хочешь показать.',fields:'',links:'',ac:'#15151c'});
-const DEF=()=>clean({name:'Моя колода',sub:'Нажми на карту, чтобы перевернуть и прочитать',layout:'fan',cards:[
- {kind:'sun',title:'Привет, я здесь',text:'Коротко о себе. Нажми «править» и замени этот текст на свой.',fields:'имя: впиши своё\nгород: где-то рядом',links:'',ac:'#15151c'},
- {kind:'music',title:'Музыка',text:'Что слушаю и что делаю сам.',fields:'жанры: всякие\nинструмент: любой, что под рукой',links:'',ac:'#26304f'},
- {kind:'code',title:'Проекты',text:'Над чем работаю прямо сейчас.',fields:'сейчас: собираю свою колоду',links:'',ac:'#3a2a33'},
- {kind:'link',title:'Где меня найти',text:'Все ссылки в одном месте.',fields:'',links:'Telegram | https://t.me/',ac:'#2f3238'}]});
+const DEF=()=>clean({name:'fxn',sub:'allofme',layout:'fan',cards:[
+ {kind:'heart',title:'personal',text:'howdy',fields:'зовут: игорек\nживу: где-то рядом\n sex: регулярный',links:'',ac:'#15151c'},
+ {kind:'music',title:'music',text:'чет слушаю и делаю сам.',fields:'daw: fl\n,links:'',ac:'#26304f'},
+ {kind:'photo',title:'съемки',text:'пока ничего нет.',fields:'shooting: по людям\n снимаю: домашнее\n в целом: тасую карты',links:'',ac:'#3a2a33'},
+ {kind:'link',title:'links',text:'alllinks here.',fields:'',links:'Telegram | https://t.me/funwhitee',ac:'#2f3238'}]});
 const enc=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
 const dec=s=>JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));
 function clean(o){if(!o||!Array.isArray(o.cards)||!o.cards.length)throw 0;
